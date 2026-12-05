@@ -1,0 +1,6 @@
+Date,level,message
+26-08-2023,INFO,Application started
+28-09-2023,ERROR,Failed to connect to database
+29-09-2023,INFO,User logged in
+01-10-2023,WARNING,Low disk space
+31-10-2023,INFO,Application stopped

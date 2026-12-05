@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# macOS metadata
+.DS_Store
+
+# Testing caches
+.pytest_cache/
+.coverage
+htmlcov/
